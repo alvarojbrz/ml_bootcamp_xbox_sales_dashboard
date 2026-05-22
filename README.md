@@ -28,6 +28,3 @@ O dashboard incluído no ficheiro Excel (`Dashboard_Vendas_Xbox.xlsx`) foi conce
 2.  Abra o ficheiro no Microsoft Excel (ou num software de folhas de cálculo compatível, como o Google Sheets).
 3.  A primeira folha, **"Dashboard"**, apresenta a visão de gestão (gráficos e KPIs).
 4.  A segunda folha, **"Base de Dados"**, contém os dados originais estruturados, permitindo realizar filtros personalizados e Tabelas Dinâmicas adicionais.
-
----
-*Dashboard gerado automaticamente com recurso a Python (`pandas` e `openpyxl`).*
